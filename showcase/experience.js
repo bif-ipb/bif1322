@@ -24,9 +24,12 @@ function scheduleStory(){
 }
 function resetStory(){clearTimeout(storyTimer);document.body.dataset.story='title';storyRemaining=4400;storyActive=true;scheduleStory();}
 const sound=new Soundtrack($('#soundtrack'),state=>{
-  const enabled=state.started&&state.enabled;
-  $('#sound-toggle').setAttribute('aria-pressed',String(enabled));$('#sound-toggle').setAttribute('aria-label',enabled?'Dengarkan tanpa suara':'Aktifkan suara');
+  const enabled=state.started&&state.enabled&&!state.waitingForGesture;
+  const needsGesture=state.enabled&&state.waitingForGesture;
+  $('#sound-toggle').setAttribute('aria-pressed',String(enabled));$('#sound-toggle').setAttribute('aria-label',enabled?'Matikan musik':'Aktifkan musik');
   $('#sound-toggle').title=enabled?'Matikan musik':'Aktifkan musik';$('#sound-toggle').classList.toggle('playing',state.playing);
+  $('#sound-toggle').classList.toggle('needs-gesture',needsGesture);
+  $('#sound-label').hidden=!needsGesture;
 });
 function retryAutoplay(event){
   if(!event.isTrusted||event.target.closest?.('#sound-toggle')||!sound.waitingForGesture||!sound.shouldPlay)return;
@@ -109,7 +112,7 @@ async function showScene(next,{animate=true}={}){
 $('#begin').onclick=()=>{if(!sound.started)sound.start(true);tone('open');showScene('builders');};
 $('#ready').onclick=()=>{tone('open');showScene('gallery');};
 $('#skip').onclick=()=>showScene('gallery');
-$('#sound-toggle').onclick=()=>sound.started?sound.toggle():sound.start(true);
+$('#sound-toggle').onclick=()=>sound.waitingForGesture||!sound.started||!sound.enabled?sound.start(true):sound.toggle();
 $('#dean-appreciation').onclick=()=>{tone('open');$('#appreciation-dialog').showModal();};
 $('#close-appreciation').onclick=()=>$('#appreciation-dialog').close();
 $('#appreciation-dialog').addEventListener('close',()=>$('#dean-appreciation').focus({preventScroll:true}));
