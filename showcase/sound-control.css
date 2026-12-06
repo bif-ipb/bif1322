@@ -7,4 +7,10 @@ body[data-scene] #sound-toggle.needs-gesture{min-width:88px}
 body[data-scene] #sound-toggle:hover{background:#294535;color:#fff}
 #sound-toggle:focus-visible{outline:2px solid #c8e1cc;outline-offset:4px}
 #sound-label[hidden]{display:none}
+.loading-start{display:block;width:180px;min-height:56px;margin:0 auto;padding:12px 24px;border:1px solid #87baa1;border-radius:4px;background:#193b2e;color:#eff7ec;font:500 20px/1.4 var(--font);cursor:pointer;transition:background .2s,border-color .2s}
+.loading-start:hover{background:#28533e;border-color:#c2e4c4}
+.loading-start:focus-visible{outline:2px solid #c2e4c4;outline-offset:5px}
+.loading-start:disabled{cursor:default}
+.loading-start[hidden],#loading-status[hidden],.loading-track[hidden]{display:none}
+.loading-screen[data-state=ready] .circuit-traces,.loading-screen[data-state=ready] .chip-core{animation:none}
 @media(max-width:600px){body[data-scene] #sound-toggle{font-size:13px}body[data-scene] #sound-toggle.needs-gesture{padding:10px;gap:7px}#sound-toggle svg{width:20px;height:20px}}

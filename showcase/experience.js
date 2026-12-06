@@ -39,8 +39,7 @@ function retryAutoplay(event){
 }
 document.addEventListener('click',retryAutoplay,true);
 document.addEventListener('keydown',retryAutoplay,true);
-// Try during the loading sequence, so its first user interaction can also unlock audio.
-sound.start(true);
+// Music and the story begin only after Start, inside a real user interaction.
 
 // Short interface tone with enough attack to remain audible over the soundtrack.
 function tone(kind='open'){
@@ -223,11 +222,20 @@ function fallback(){
 // Asset readiness and a short opening animation are separate: no fabricated progress percentage.
 const bounded=(promise,ms)=>Promise.race([promise,new Promise(resolve=>setTimeout(resolve,ms))]);
 const audioReady=new Promise(resolve=>{const audio=$('#soundtrack');if(audio.readyState>=1)return resolve();audio.addEventListener('loadedmetadata',resolve,{once:true});audio.addEventListener('error',resolve,{once:true});});
-Promise.allSettled([bounded(rendererReady,8000),bounded(document.fonts.ready,5000),bounded(audioReady,5000),delay(reduced.matches?400:2100)]).then(async()=>{
-  $('#loading-screen').setAttribute('aria-busy','false');
+let openingReady=false,openingStarted=false;
+$('#start-experience').onclick=async()=>{
+  if(!openingReady||openingStarted)return;
+  openingStarted=true;$('#start-experience').disabled=true;
+  sound.start(true);tone('open');
   document.body.dataset.loading='false';$('#loading-screen').classList.add('is-exiting');
   if(!reduced.matches)await delay(850);
   $('#loading-screen').hidden=true;$('main').inert=false;$('.masthead').inert=false;
   $('#challenge').classList.add('entering');$('#challenge-title').focus({preventScroll:true});resetStory();
+};
+Promise.allSettled([bounded(rendererReady,8000),bounded(document.fonts.ready,5000),bounded(audioReady,5000),delay(reduced.matches?400:2100)]).then(()=>{
+  openingReady=true;
+  $('#loading-screen').setAttribute('aria-busy','false');$('#loading-screen').dataset.state='ready';
+  $('#loading-status').hidden=true;$('.loading-track').hidden=true;
+  $('#start-experience').hidden=false;$('#start-experience').focus({preventScroll:true});
 });
 window.experience={showScene,openProject:id=>openProject(projects.find(p=>p.id===id)),showTab,get scene(){return scene;},get audioState(){return sound.state;}};
