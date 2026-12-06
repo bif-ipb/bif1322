@@ -26,8 +26,9 @@ function resetStory(){clearTimeout(storyTimer);document.body.dataset.story='titl
 const sound=new Soundtrack($('#soundtrack'),state=>{
   const enabled=state.started&&state.enabled&&!state.waitingForGesture;
   const needsGesture=state.enabled&&state.waitingForGesture;
-  $('#sound-toggle').setAttribute('aria-pressed',String(enabled));$('#sound-toggle').setAttribute('aria-label',enabled?'Matikan musik':'Aktifkan musik');
-  $('#sound-toggle').title=enabled?'Matikan musik':'Aktifkan musik';$('#sound-toggle').classList.toggle('playing',state.playing);
+  const soundLabel=needsGesture?'Start':enabled?'Matikan musik':'Aktifkan musik';
+  $('#sound-toggle').setAttribute('aria-pressed',String(enabled));$('#sound-toggle').setAttribute('aria-label',soundLabel);
+  $('#sound-toggle').title=soundLabel;$('#sound-toggle').classList.toggle('playing',state.playing);
   $('#sound-toggle').classList.toggle('needs-gesture',needsGesture);
   $('#sound-label').hidden=!needsGesture;
 });

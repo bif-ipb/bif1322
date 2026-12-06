@@ -2,6 +2,8 @@
 body[data-scene] .masthead{z-index:20}
 body[data-scene] #sound-toggle{display:inline-flex;align-items:center;justify-content:center;gap:9px;flex-shrink:0;margin-left:auto;width:44px;height:44px;padding:10px;border:0;border-radius:5px;background:none;color:#bfdbc5;font:500 14px/1.4 var(--font);letter-spacing:0;white-space:nowrap}
 body[data-scene] #sound-toggle.needs-gesture{width:auto;padding:10px 14px;border:1px solid #86aa925e;background:#13281fe6;color:#e0efdf}
+body[data-scene] #sound-toggle.needs-gesture{min-width:88px}
+#sound-toggle.needs-gesture svg{display:none}
 body[data-scene] #sound-toggle:hover{background:#294535;color:#fff}
 #sound-toggle:focus-visible{outline:2px solid #c8e1cc;outline-offset:4px}
 #sound-label[hidden]{display:none}
