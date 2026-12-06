@@ -1,0 +1,38 @@
+/* An award notice with a compact process column. */
+#gallery .gallery-heading{gap:28px;align-items:center}
+#gallery #gallery-title{flex:1;min-width:0}
+.appreciation-link{flex-shrink:0;display:inline-flex;align-items:center;gap:10px;border:0;border-bottom:1px solid #b6a77160;background:none;padding:4px 0 8px;color:#dccb9b;font:500 15px/1.4 var(--font);white-space:nowrap;transition:color .2s}
+.appreciation-link img{width:46px;height:46px}
+.appreciation-link:hover{color:#f4e7c4;border-bottom-color:currentColor}
+#appreciation-dialog{width:min(850px,calc(100vw - 32px));max-height:90dvh;padding:30px 32px;position:fixed;border:1px solid #bdaf7f50;border-radius:6px;background:#111b15;color:#e9eddf;box-shadow:0 25px 120px #000b;overflow:auto}
+#appreciation-dialog::backdrop{background:#020906db;backdrop-filter:blur(10px)}
+#appreciation-dialog[open]{animation:award-open .2s ease-out}
+.appreciation-close{position:absolute;top:16px;right:16px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:#bac6b9;font:28px/1 var(--font);border-radius:4px}
+.appreciation-close:hover{background:#b6c8b511;color:white}
+.appreciation-heading{display:flex;align-items:center;gap:16px;padding:0 32px 22px 0;margin-bottom:26px;border-bottom:1px solid #b5ba9f30}
+.appreciation-heading img{width:48px;height:56px;flex-shrink:0}
+.appreciation-heading h2{font:500 32px/1.15 var(--font);letter-spacing:-.8px;margin:0;color:#ede8d6}
+.appreciation-heading h2{min-width:0}
+.appreciation-body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px}
+#appreciation-dialog h3{font:500 15px/1.5 var(--font);color:#aabbaa;letter-spacing:0;margin:0 0 16px}
+.award-categories{padding:0;margin:0;border:0}
+.award-categories ul{list-style:none;margin:0;padding:0}
+.award-categories li{font:500 25px/1.3 var(--font);letter-spacing:-.5px;padding:14px 0;color:#f0eddd;border-bottom:1px solid #a7b29b25}
+.award-categories li:first-child{padding-top:0}
+.award-note{font:14px/1.6 var(--font);color:#a3b5a3;margin:18px 0 0;max-width:300px}
+.appreciation-process{border-left:1px solid #b5ba9f30;padding-left:30px}
+.award-stages{list-style:none;margin:0;padding:0}
+.award-stage{position:relative;display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:12px;row-gap:5px;padding:0 0 25px}
+.award-stage:last-child{padding-bottom:0}
+.award-step-number{grid-column:1;grid-row:1/3;color:#7c9481;font:13px/1.8 var(--mono)}
+.award-stage h4{font:500 16px/1.5 var(--font);color:#bacbbd;margin:0}
+.award-stage p{font:14px/1.5 var(--font);color:#94ac9a;margin:0;grid-column:2}
+.award-stage.is-current h4{color:#f3e6bc}
+.award-stage.is-current .award-step-number{color:#dec485}
+.award-stage.is-current p{color:#d7bf84}
+.award-stage:not(:last-child):after{content:'';position:absolute;left:8px;top:30px;bottom:9px;width:1px;background:#86a18c3d}
+.appreciation-link:focus-visible,#appreciation-dialog :focus-visible{outline:2px solid #d8c386;outline-offset:4px}
+@keyframes award-open{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:1100px){#gallery .gallery-heading{flex-wrap:wrap}#gallery #gallery-title{flex-basis:100%}.appreciation-link{margin-left:auto}.appreciation-link img{width:42px;height:42px}}
+@media(max-width:600px){#gallery .gallery-heading{gap:15px}.appreciation-link{margin-left:0}#appreciation-dialog{width:calc(100vw - 24px);padding:24px}.appreciation-heading{gap:12px;margin-bottom:20px;padding-right:24px}.appreciation-heading h2{font-size:27px}.appreciation-heading img{width:38px;height:48px}.appreciation-close{top:8px;right:6px}.appreciation-body{grid-template-columns:1fr;gap:26px}.appreciation-process{border-left:0;border-top:1px solid #b5ba9f30;padding:22px 0 0}.award-categories li{font-size:23px}.award-note{margin-top:14px}.award-stage{padding-bottom:22px}.award-stage:last-child{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){#appreciation-dialog[open]{animation:none}.appreciation-link{transition:none}}

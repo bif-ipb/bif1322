@@ -1,0 +1,42 @@
+/* Presentation room: compact controls, generous space for the work itself. */
+#project-dialog{width:min(1280px,96vw);max-height:95dvh;border:1px solid #a3b8ab35;border-radius:3px;background:#101713;box-shadow:0 35px 140px #000b}
+#project-dialog .dialog-header{position:relative;padding:20px 26px 0;min-height:31px}
+#project-dialog .dialog-header .eyebrow{font:11px/1.5 var(--font);color:#8d9f94;letter-spacing:0;text-transform:none}
+#project-dialog #close-project{position:absolute;right:18px;top:14px;width:38px;height:38px;border:0;border-radius:0;background:transparent;color:#b7c7bc;font-size:23px}
+#project-dialog #close-project:hover{color:white;background:#a7c1ae13}
+#project-dialog .dialog-intro{padding:6px 26px 17px}
+#project-dialog .dialog-intro h2{font:500 29px/1.15 var(--font);letter-spacing:-.8px;padding-right:36px}
+#project-dialog .project-tabs{padding:0 26px;gap:25px;flex-wrap:wrap;min-height:48px;border-top:0;border-bottom:1px solid #a9c1b323;background:transparent}
+#project-dialog .project-tabs button,#project-dialog .project-tabs a{position:relative;padding:13px 0;border:0;border-radius:0;color:#8c9f92;font:11px/1.5 var(--font);background:transparent}
+#project-dialog .project-tabs button[aria-pressed=true]{color:#e6eee6;background:none;border:0}
+#project-dialog .project-tabs button[aria-pressed=true]:after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:2px;background:#a8c0a9}
+#project-dialog .project-tabs button:hover,#project-dialog .project-tabs a:hover{color:white}
+#project-dialog .project-tabs a{margin-left:auto}
+#project-body{min-height:160px}
+#project-dialog .project-overview{padding:28px 26px 32px;grid-template-columns:minmax(0,1.45fr) minmax(270px,1fr);gap:32px}
+#project-dialog .project-overview img{border:0;border-radius:0}
+#project-dialog .project-overview p{font-size:12px;line-height:1.85;color:#b5c3b9}
+#project-dialog .team{margin-top:22px;padding-top:0;border:0}
+#project-dialog .team h3{font:500 12px var(--font);letter-spacing:0;text-transform:none;color:#e0e9e1;margin-bottom:12px}
+#project-dialog .member{padding:6px 0;border:0;font-size:11px;gap:12px}
+#project-dialog .member small{color:#7f9685;font-size:10px}
+#project-body video{max-height:69dvh;min-height:220px;width:100%;background:#050806}
+.deck-viewer{background:#080d0a;position:relative}
+.deck-stage{height:clamp(260px,65dvh,780px);overflow:auto;position:relative;padding:12px 16px;display:flex;align-items:safe center;justify-content:safe center}
+.deck-sheet{flex-shrink:0;line-height:0;margin:auto}
+.deck-sheet canvas{display:block;background:#fff;box-shadow:0 4px 35px #0005;max-width:none}
+.deck-message{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-50%);margin:0;padding:12px 18px;background:#111d16ed;color:#b2c9b8;font:12px/1.6 var(--font);text-align:center;min-width:180px}
+.deck-message button{border:0;background:none;text-decoration:underline;color:#eff5ed;padding:5px}
+.deck-controls{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:8px 22px;background:#101713;border-top:1px solid #a8c4b01c}
+.deck-pagination,.deck-zoom{display:flex;align-items:center;gap:12px}
+.deck-controls button{display:grid;place-items:center;width:36px;height:34px;font:20px var(--font);background:transparent;color:#ceddce;border:0;border-radius:2px}
+.deck-controls button:hover:not(:disabled){background:#a9cbb31a;color:white}
+.deck-controls button:disabled{opacity:.25;cursor:default}
+.deck-count{font:11px var(--mono);color:#b2c4b7;min-width:62px;text-align:center}
+.deck-scale{font:10px var(--mono);color:#869e8d;min-width:40px;text-align:center}
+.deck-readable{pointer-events:none}
+.deck-viewer:fullscreen{width:100%;height:100%;display:flex;flex-direction:column}
+.deck-viewer:fullscreen .deck-stage{flex:1;height:0;min-height:0}
+.deck-viewer:fullscreen .deck-controls{flex-shrink:0}
+@media(max-width:700px){#project-dialog .deck-stage{height:clamp(220px,62vw,400px);min-height:0}#project-dialog .deck-viewer:fullscreen .deck-stage{height:0;flex:1}}
+@media(max-width:700px){#project-dialog{width:calc(100vw - 12px);max-height:96dvh}#project-dialog .dialog-header{padding:16px 16px 0}#project-dialog .dialog-intro{padding:6px 16px 14px}#project-dialog .dialog-intro h2{font-size:26px}#project-dialog .project-tabs{padding:0 16px;gap:18px}#project-dialog .project-tabs button,#project-dialog .project-tabs a{font-size:10px}#project-dialog .project-tabs a{margin-left:auto}#project-dialog .project-overview{padding:20px 16px 24px;grid-template-columns:1fr;gap:18px}#project-dialog .member{flex-wrap:wrap}.deck-stage{height:55dvh;min-height:230px;padding:12px 8px}.deck-controls{padding:8px;gap:5px}.deck-pagination,.deck-zoom{gap:3px}.deck-controls button{width:32px}.deck-count{min-width:53px}.deck-scale{min-width:34px}.deck-message{font-size:11px}}

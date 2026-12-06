@@ -1,0 +1,213 @@
+{
+    "7":  [
+              {
+                  "name":  "Noel Goklas Partogi Napitupulu",
+                  "nim":  "G0401241004",
+                  "role":  "Project Manager"
+              },
+              {
+                  "name":  "Muhammad Kevin Selifa Rizqan Qinthara",
+                  "nim":  "G0401241014",
+                  "role":  "Back End"
+              },
+              {
+                  "name":  "Keysha Adya Aulia Rachman",
+                  "nim":  "G0401241059",
+                  "role":  "Tester"
+              },
+              {
+                  "name":  "Alya Cahya Kamilah",
+                  "nim":  "G0401241010",
+                  "role":  "System Analyst"
+              },
+              {
+                  "name":  "Elvin Ramadhani",
+                  "nim":  "G0401241052",
+                  "role":  "Front End"
+              }
+          ],
+    "3":  [
+              {
+                  "name":  "Dhafin Fasya Arifin",
+                  "nim":  "G0401241017",
+                  "role":  "Project Manager"
+              },
+              {
+                  "name":  "Rakazaki Putra Hendrawan",
+                  "nim":  "G0401241056",
+                  "role":  "Back End"
+              },
+              {
+                  "name":  "Muhammad Fattha Akbarsyah",
+                  "nim":  "G0401241008",
+                  "role":  "Tester"
+              },
+              {
+                  "name":  "Yafits Mubarak",
+                  "nim":  "G0401241001",
+                  "role":  "System Analyst"
+              },
+              {
+                  "name":  "Abid Ra\u0027fad Aziz",
+                  "nim":  "G0401241029",
+                  "role":  "Front End"
+              }
+          ],
+    "2":  [
+              {
+                  "name":  "Mario Ilham Ramadhan",
+                  "nim":  "G0401241028",
+                  "role":  "Project Manager"
+              },
+              {
+                  "name":  "Zulfa Zein Ashr",
+                  "nim":  "G0401241016",
+                  "role":  "Back End"
+              },
+              {
+                  "name":  "Asril Maulana Akbar",
+                  "nim":  "G0401241053",
+                  "role":  "Front End"
+              },
+              {
+                  "name":  "Muthia Rahma",
+                  "nim":  "G0401241007",
+                  "role":  "System Analyst"
+              }
+          ],
+    "1":  [
+              {
+                  "name":  "Rafif Alfarrel Nugroho",
+                  "nim":  "G0401241015",
+                  "role":  "Project Manager"
+              },
+              {
+                  "name":  "Fajar Dhuha Zafran",
+                  "nim":  "G0401241009",
+                  "role":  "Back End"
+              },
+              {
+                  "name":  "Roni Andripan",
+                  "nim":  "G0401241005",
+                  "role":  "Tester"
+              },
+              {
+                  "name":  "Aldo Rafiz Aprilian",
+                  "nim":  "G0401241051",
+                  "role":  "System Analyst"
+              },
+              {
+                  "name":  "Azril Ilham Fajrian",
+                  "nim":  "G0401241020",
+                  "role":  "Front End"
+              }
+          ],
+    "4":  [
+              {
+                  "name":  "Rakan Fawwaz Irawadi",
+                  "nim":  "G0401241032",
+                  "role":  "Project Manager"
+              },
+              {
+                  "name":  "Isnaini Tiana Hayu",
+                  "nim":  "G0401241021",
+                  "role":  "Back End"
+              },
+              {
+                  "name":  "Fannikha Haeny Dzikriany",
+                  "nim":  "G0401241031",
+                  "role":  "Tester"
+              },
+              {
+                  "name":  "Akna Mafais Firjatullah",
+                  "nim":  "G0401241027",
+                  "role":  "System Analyst"
+              },
+              {
+                  "name":  "Moreno Ardiansyah",
+                  "nim":  "G0401241024",
+                  "role":  "Front End"
+              }
+          ],
+    "6":  [
+              {
+                  "name":  "Selma Putri Edenia",
+                  "nim":  "G0401241012",
+                  "role":  "Project Manager"
+              },
+              {
+                  "name":  "Ilhan Khayru Azani",
+                  "nim":  "G0401241006",
+                  "role":  "Back End"
+              },
+              {
+                  "name":  "Muhammad Haedar Rafli Aryadinata",
+                  "nim":  "G0401241013",
+                  "role":  "Tester"
+              },
+              {
+                  "name":  "Tri Setyo Agus Wibowo",
+                  "nim":  "G0401241018",
+                  "role":  "System Analyst"
+              },
+              {
+                  "name":  "Fachra Rofi Ariandi",
+                  "nim":  "G0401241030",
+                  "role":  "Front End"
+              }
+          ],
+    "5":  [
+              {
+                  "name":  "Candra Rizky Puspaning Kardhian",
+                  "nim":  "G0401241023",
+                  "role":  "Project Manager"
+              },
+              {
+                  "name":  "Afifah Dinah Zhafirah",
+                  "nim":  "G0401241011",
+                  "role":  "Back End"
+              },
+              {
+                  "name":  "Guruh Wahyu Sinatra",
+                  "nim":  "G0401241062",
+                  "role":  "Tester"
+              },
+              {
+                  "name":  "Talitha Yumna Akbariani",
+                  "nim":  "G0401241002",
+                  "role":  "System Analyst"
+              },
+              {
+                  "name":  "Raihan Arionanda N",
+                  "nim":  "G0401241033",
+                  "role":  "Front End"
+              }
+          ],
+    "8":  [
+              {
+                  "name":  "Pramoedya Favian Alfarisy",
+                  "nim":  "G0401241022",
+                  "role":  "Project Manager"
+              },
+              {
+                  "name":  "Akmal Fauzan Nurantho",
+                  "nim":  "G0401241060",
+                  "role":  "Back End"
+              },
+              {
+                  "name":  "Evantri Nouval Pambudi Hanif",
+                  "nim":  "G0401241041",
+                  "role":  "Tester"
+              },
+              {
+                  "name":  "Nakhwah Zulfatul Wardah",
+                  "nim":  "G0401241026",
+                  "role":  "System Analyst"
+              },
+              {
+                  "name":  "Aulia Gianinda",
+                  "nim":  "G0401241050",
+                  "role":  "Front End"
+              }
+          ]
+}

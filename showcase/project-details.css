@@ -1,0 +1,55 @@
+/* Readable project information and familiar document actions. */
+#project-dialog{width:min(1200px,96vw);max-height:94dvh;border-radius:8px;background:#111c17}
+#project-dialog .dialog-header{padding:26px 32px 0;min-height:28px}
+#project-dialog .dialog-header .eyebrow{font:15px/1.5 var(--font);color:#adbcaf}
+#project-dialog #close-project{right:20px;top:18px;width:44px;height:44px;border:1px solid #a3b8ab38;border-radius:6px;display:grid;place-items:center}
+.project-icon{width:22px;height:22px;fill:currentColor;flex-shrink:0}
+#project-dialog .dialog-intro{padding:8px 32px 24px}
+#project-dialog .dialog-intro h2{font-size:38px;letter-spacing:-1px;line-height:1.15}
+#project-dialog .project-tabs{display:flex;padding:14px 32px;gap:8px;background:#0b1510;border-block:1px solid #a9c1b323}
+#project-dialog .project-tabs button,#project-dialog .project-tabs a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 16px;font:500 15px/1.4 var(--font);border:1px solid transparent;border-radius:5px;color:#b8c8bd;white-space:nowrap;text-decoration:none}
+#project-dialog .project-tabs button[hidden]{display:none}
+#project-dialog .project-tabs button[aria-pressed=true]{background:#d6e4cf;color:#13251b;border-color:#d6e4cf}
+#project-dialog .project-tabs button[aria-pressed=true]:after{display:none}
+#project-dialog .project-tabs button:hover:not([aria-pressed=true]),#project-dialog .project-tabs a:hover{background:#1c3024;color:#edf4e9}
+#project-dialog .project-tabs #github{margin-left:auto;border-color:#819d894d;color:#edf4e9}
+#project-dialog .project-overview{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px;padding:32px;align-items:start}
+#project-dialog .overview-media{min-width:0}
+#project-dialog .overview-media img{display:block;width:100%;height:auto;max-height:320px;aspect-ratio:16/10;object-fit:contain;background:#09110c;border-radius:3px}
+#project-dialog .overview-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+#project-dialog .resource-action{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 16px;min-height:48px;border:1px solid #87a39166;border-radius:5px;background:#192c21;color:#ecf3e9;text-decoration:none;font:500 15px/1.4 var(--font);cursor:pointer}
+#project-dialog .resource-action:hover{background:#294532;border-color:#bed5bb}
+#project-dialog .overview-copy h3{font:600 18px/1.4 var(--font);margin:0 0 10px;color:#edf4eb;letter-spacing:0}
+#project-dialog .project-overview .project-description{font:400 17px/1.75 var(--font);color:#bdcbbf;margin:0}
+#project-dialog .overview-documents{display:flex;align-items:center;gap:10px;width:100%;padding:16px 0;margin:12px 0 20px;border:0;border-block:1px solid #9eb6a32b;background:none;color:#d7e8c9;font:500 16px/1.4 var(--font);text-align:left}
+#project-dialog .overview-documents:hover{color:#fff}
+#project-dialog .overview-documents .action-arrow{margin-left:auto;font-size:24px}
+#project-dialog .team{margin-top:0;padding:0;border:0}
+#project-dialog .team h3{font-size:18px;margin-bottom:8px}
+#project-dialog .member{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:3px 18px;padding:12px 0;border-bottom:1px solid #a0b4a31c;font:500 16px/1.5 var(--font)}
+#project-dialog .member small{font:400 14px/1.5 var(--font);color:#a6bba9;white-space:normal}
+#project-dialog .project-documents{padding:28px 32px 36px}
+#project-dialog .documents-heading{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px;margin-bottom:30px}
+#project-dialog .documents-heading h3{font:500 24px/1.3 var(--font);width:100%;margin:0;color:#eff4ea}
+#project-dialog .documents-heading p{font:15px/1.65 var(--font);color:#b7c6b9;max-width:520px;margin:0}
+#project-dialog .documents-shortcuts{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+#project-dialog .document-group{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding-top:24px;margin-top:24px;border-top:1px solid #93b19c38}
+#project-dialog .document-group h4{font:500 18px/1.5 var(--font);color:#dce9d5;margin:12px 0 0}
+#project-dialog .document-list{list-style:none;padding:0;margin:0}
+#project-dialog .document-row{display:flex;align-items:center;gap:14px;border-bottom:1px solid #93b19c1f}
+#project-dialog .document-row:last-child{border-bottom:0}
+#project-dialog .document-link{display:grid;grid-template-columns:24px minmax(0,1fr) 18px;column-gap:14px;row-gap:3px;align-items:center;flex:1;min-width:0;min-height:76px;padding:14px 0;color:#ecf3e9;text-decoration:none;font:500 16px/1.45 var(--font)}
+#project-dialog .document-link>.project-icon:first-child{grid-row:1/3;color:#a5c4a8}
+#project-dialog .document-link>span{grid-column:2}
+#project-dialog .document-location{grid-column:2;font:13px/1.4 var(--font);color:#9fb2a4}
+#project-dialog .document-link>.project-icon:last-child{grid-column:3;grid-row:1/3;width:17px;height:17px;color:#adc6af}
+#project-dialog .document-link:hover>span{text-decoration:underline;text-underline-offset:4px}
+#project-dialog .document-source{display:inline-flex;align-items:center;gap:7px;flex-shrink:0;padding:10px;color:#a8bdae;font:13px/1.4 var(--font);text-decoration:none;border-radius:4px}
+#project-dialog .document-source .project-icon{width:16px;height:16px}
+#project-dialog .document-source:hover{color:white;background:#adc6af12}
+#project-dialog .deck-controls button{min-width:44px;min-height:44px}
+#project-dialog .deck-count,#project-dialog .deck-scale{font-size:14px}
+#project-dialog .deck-message{font-size:15px}
+#project-dialog [hidden]{display:none!important}
+@media(max-width:950px){#project-dialog .project-tabs{padding:12px 24px}#project-dialog .project-tabs #github{margin-left:0}#project-dialog .project-overview{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px;padding:24px}#project-dialog .documents-shortcuts{margin-left:0;margin-top:12px}#project-dialog .document-group{grid-template-columns:160px minmax(0,1fr);gap:18px}#project-dialog .document-row{align-items:flex-start;flex-wrap:wrap;gap:0}#project-dialog .document-link{flex-basis:100%}#project-dialog .document-source{margin:0 0 10px 28px;padding-top:2px}}
+@media(max-width:700px){#project-dialog{width:calc(100vw - 16px);max-height:96dvh}#project-dialog .dialog-header{padding:20px 20px 0}#project-dialog .dialog-header .eyebrow{font-size:14px}#project-dialog .dialog-intro{padding:8px 20px 20px}#project-dialog .dialog-intro h2{font-size:32px}#project-dialog .project-tabs{padding:12px;gap:6px}#project-dialog .project-tabs button,#project-dialog .project-tabs a{font-size:14px;padding:10px 12px;min-height:46px}#project-dialog .project-tabs .project-icon{width:19px;height:19px}#project-dialog .project-overview{grid-template-columns:1fr;padding:22px 20px;gap:26px}#project-dialog .overview-media img{max-height:240px;aspect-ratio:16/9}#project-dialog .project-overview .project-description{font-size:16px}#project-dialog .project-documents{padding:24px 20px}#project-dialog .document-group{display:block;padding-top:20px;margin-top:20px}#project-dialog .document-group h4{margin:0 0 8px}#project-dialog .document-link{font-size:16px}#project-dialog .documents-heading h3{font-size:23px}#project-dialog .deck-controls{flex-wrap:wrap;justify-content:center;gap:6px 14px}}

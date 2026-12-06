@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081314">
+  <meta name="description" content="BIF Project Showcase: karya 39 pengembang dalam 8 kelompok. Jelajahi proyek Variant Calling dan GWAS mahasiswa Bioinformatika IPB University.">
+  <link rel="canonical" href="https://bif-ipb.github.io/bif1322/showcase/">
+  <title>BIF Project Showcase | IPB University</title>
+  <link rel="icon" href="./assets/ipb-emblem.png">
+  <link rel="stylesheet" href="experience.css">
+  <link rel="stylesheet" href="story.css">
+  <link rel="stylesheet" href="tech.css">
+  <link rel="stylesheet" href="builders.css">
+  <link rel="stylesheet" href="gallery.css">
+  <link rel="stylesheet" href="project-viewer.css">
+  <link rel="stylesheet" href="appreciation.css">
+  <link rel="stylesheet" href="project-details.css">
+</head>
+<body data-scene="challenge" data-loading="true" data-story="title">
+  <section id="loading-screen" class="loading-screen" aria-label="Persiapan intro" aria-busy="true">
+    <div class="loading-grid" aria-hidden="true"></div>
+    <div class="loading-content">
+      <svg class="loading-circuit" viewBox="0 0 240 180" fill="none" aria-hidden="true"><g class="circuit-traces"><path d="M0 40h62l20 20v20h22M0 140h65l20-20v-20h19M240 40h-62l-20 20v20h-22M240 140h-65l-20-20v-20h-19M120 0v58M120 180v-58"/><path d="M40 0v32l32 32M200 0v32l-32 32M40 180v-32l32-32M200 180v-32l-32-32"/></g><rect class="chip-frame" x="91" y="61" width="58" height="58" rx="4"/><rect class="chip-core" x="103" y="73" width="34" height="34" rx="2"/><path class="chip-symbol" d="m114 82-7 8 7 8m12-16 7 8-7 8"/></svg>
+      <p id="loading-status" role="status">Memuat…</p>
+      <div class="loading-track" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+  <div id="stage" aria-hidden="true"></div><div class="atmosphere" aria-hidden="true"></div>
+  <div id="tech-backdrop" aria-hidden="true">
+    <div class="workstation">
+      <div class="monitor"><div class="monitor-screen"><div class="code-bar"><span><i></i><i></i><i></i></span><span>pipeline.py</span><span>Python</span></div><div class="code-body"><span class="code-line"><i>01</i><b>from</b> pathlib <b>import</b> Path</span><span class="code-line"><i>02</i><b>from</b> subprocess <b>import</b> run</span><span class="code-line"><i>03</i></span><span class="code-line"><i>04</i><em># Prepare sequencing reads</em></span><span class="code-line"><i>05</i>reads = Path(<q>reads.fastq</q>)</span><span class="code-line"><i>06</i>clean = Path(<q>clean.fastq</q>)</span><span class="code-line"><i>07</i></span><span class="code-line"><i>08</i>run([<q>fastp</q>, <q>-i</q>, str(reads),</span><span class="code-line"><i>09</i>     <q>-o</q>, str(clean)],</span><span class="code-line"><i>10</i>    check=<b>True</b>)</span><span class="code-line"><i>11</i><span class="code-cursor"></span></span></div><div class="screen-bottom"><span>SEQUENCE / SOFTWARE</span><span>UTF-8</span></div><div class="screen-scan"></div></div><div class="monitor-bezel"><span></span></div></div>
+      <div class="monitor-stand"></div><div class="monitor-base"></div><div class="keyboard"><div></div></div>
+    </div>
+    <div class="pipeline-wire"><span>FASTQ</span><i></i><span>QC</span><i></i><span>ALIGN</span><i></i><span>VARIANTS</span><b></b></div>
+    <div class="data-stream"><span>reads.fastq</span><span>clean.fastq</span><span>aligned.bam</span><span>variants.vcf</span></div>
+  </div>
+  <div id="scene-transition" aria-hidden="true"><div class="transition-grid"></div><div class="transition-beam"></div></div>
+  <header class="masthead">
+    <a class="identity" href="../index.html"><img src="./assets/ipb-emblem.png" alt="IPB University"><span>BIOINFORMATIKA <small>IPB UNIVERSITY</small></span></a>
+    <span class="course-id">BIF1322 <span>/</span> PROJECT SHOWCASE <b>2026</b></span>
+    <button id="sound-toggle" class="sound" aria-pressed="false" aria-label="Aktifkan suara" title="Aktifkan suara"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 4 6 8H3v8h3l5 4V4Z"/><path class="speaker-waves" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="speaker-muted" d="m16 9 6 6m0-6-6 6"/></svg></button>
+  </header>
+  <main>
+    <section id="challenge" class="scene challenge" aria-labelledby="challenge-title">
+      <div class="challenge-copy">
+        <p class="eyebrow"><span class="dash"></span> THE BIOINFORMATICS CHALLENGE</p>
+        <h1 id="challenge-title" tabindex="-1"><span>DECODING LIFE,</span><span class="outline-word">BUILDING SOLUTIONS.</span></h1>
+        <p class="challenge-question" tabindex="-1">Bagaimana mengubah proses analisis genomik yang kompleks menjadi perangkat lunak yang terintegrasi dan mudah digunakan?</p>
+        <div class="challenge-actions"><button id="begin" class="primary tech-button"><span class="button-label">Ready?</span><span class="button-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></button><button id="skip" class="text-button">Langsung ke galeri <span aria-hidden="true">→</span></button></div>
+        <span class="listening-note">Musik menyertai perjalanan ini. Suara dapat dimatikan kapan saja.</span>
+      </div>
+      <div class="dna-caption" aria-hidden="true"><span class="caption-cross">+</span><span>THE CODE OF LIFE<small>ONE CHALLENGE. MANY POSSIBILITIES.</small></span></div>
+    </section>
+    <section id="builders" class="scene builders" aria-labelledby="builders-title" hidden>
+      <div id="floating-projects" aria-hidden="true" inert></div>
+      <div class="builders-copy">
+        <p class="builders-narrative">Mengembangkan solusi <strong>Variant Calling &amp; GWAS</strong> melalui mata kuliah <span class="course-name">Pembangunan Perangkat Lunak Bioinformatika <span class="course-code">(BIF1322)</span>.</span></p>
+        <h2 id="builders-title" tabindex="-1" aria-label="39 pengembang, 8 kelompok"><span class="stat"><strong id="developer-count" aria-hidden="true">0</strong><span>pengembang</span></span><span class="stat"><strong id="team-count" aria-hidden="true">0</strong><span>kelompok</span></span></h2>
+        <p class="builders-cohort">Karya mahasiswa Bioinformatika Angkatan 61 (2024)</p>
+        <button id="ready" class="explore-button"><span>Jelajahi Proyek</span><span class="explore-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></button>
+      </div>
+    </section>
+    <section id="gallery" class="gallery" aria-labelledby="gallery-title" hidden>
+      <div class="gallery-heading">
+        <h2 id="gallery-title" tabindex="-1">Different Approaches, Shared Ambition.</h2>
+        <button id="dean-appreciation" class="appreciation-link" aria-haspopup="dialog" aria-controls="appreciation-dialog"><img src="assets/dean-appreciation.svg" alt="" width="56" height="56"><span>Dean Appreciation</span></button>
+      </div>
+      <div id="project-grid" class="project-grid"></div>
+    </section>
+  </main>
+  <footer id="scene-footer" class="scene-footer"><span>PEMBANGUNAN PERANGKAT LUNAK BIOINFORMATIKA</span><div class="scene-progress" aria-label="Adegan"><span id="progress-1" class="active">01 <i></i> CHALLENGE</span><span id="progress-2">02 <i></i> BUILDERS</span><span>03 <i></i> WORKS</span></div></footer>
+  <dialog id="project-dialog" aria-labelledby="project-title">
+    <div class="dialog-header"><span id="project-category" class="eyebrow"></span><button id="close-project" aria-label="Tutup proyek">✕</button></div>
+    <div class="dialog-intro"><h2 id="project-title"></h2></div>
+    <nav class="project-tabs" aria-label="Konten proyek"><button data-tab="slides" aria-pressed="false">Project Deck</button><button data-tab="video" aria-pressed="false">Project Premiere</button><button data-tab="overview" aria-pressed="true">Tim &amp; Proyek</button><button data-tab="documents" aria-pressed="false">Dokumentasi</button><a id="github" target="_blank" rel="noopener noreferrer">GitHub</a></nav>
+    <div id="project-body"></div>
+  </dialog>
+  <audio id="soundtrack" src="assets/hanging-lanterns-opening-18s.mp3" preload="auto" loop></audio>
+  <dialog id="appreciation-dialog" aria-labelledby="appreciation-title">
+    <button id="close-appreciation" class="appreciation-close" aria-label="Tutup Dean Appreciation">×</button>
+    <header class="appreciation-heading"><img src="assets/dean-appreciation.svg" alt="" width="80" height="80"><h2 id="appreciation-title">Dean Appreciation</h2></header>
+<div class="appreciation-body">    <section class="award-categories" aria-labelledby="award-categories-title">
+      <h3 id="award-categories-title">Kategori penghargaan</h3>
+      <ul><li>Best Project</li><li>Inspiring Project Manager</li></ul>
+      <p class="award-note">Kategori lainnya akan diumumkan.</p>
+    </section>    <section class="appreciation-process" aria-labelledby="appreciation-process-title">
+      <h3 id="appreciation-process-title">Proses penghargaan</h3>
+      <ol class="award-stages">
+        <li class="award-stage is-current" aria-current="step">
+          <span class="award-step-number" aria-hidden="true">01</span>
+          <h4>Proses Penilaian</h4><p>Sedang berlangsung</p>
+        </li>
+        <li class="award-stage">
+          <span class="award-step-number" aria-hidden="true">02</span>
+          <h4>Penetapan Penerima</h4><p>Menunggu hasil penilaian</p>
+        </li>
+        <li class="award-stage">
+          <span class="award-step-number" aria-hidden="true">03</span>
+          <h4>Certificate Issue</h4><p>Setelah penerima ditetapkan</p>
+        </li>
+      </ol>
+    </section></div>
+  </dialog>
+  <div id="status" class="sr-only" role="status"></div>
+  <noscript><p class="noscript">Aktifkan JavaScript untuk menikmati showcase. <a href="../proyek-2026-2027.html">Lihat dokumentasi proyek ↗</a></p></noscript>
+  <script type="module" src="experience.js"></script>
+</body>
+</html>
