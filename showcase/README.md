@@ -9,6 +9,7 @@ Website statis dengan intro, galeri delapan kelompok, preview slide PDF.js, vide
 ## Memperbarui konten
 
 - Data proyek: projects.js; anggota: teams.json.
+- Video delapan kelompok disimpan di assets/video/ dan diputar langsung pada Project Premiere. Tautan Instagram di projects.js dicatat sebagai sumber publikasi.
 - Dokumentasi: project-documents.js. Tautan dicocokkan dengan issue tiap kelompok pada 6 Desember 2026; source menyimpan rujukan GitHub.
 - Slide menggunakan assets/deck-data/*.json (gzip-base64) agar ditampilkan dalam viewer tanpa memicu aplikasi pengunduh PDF.
 - Status Dean Appreciation berada di index.html; saat publikasi, penilaian sedang berlangsung.
