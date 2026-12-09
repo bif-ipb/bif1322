@@ -130,6 +130,7 @@ function externalLink(label,href,kind,cls='resource-action'){
 for(const [tab,kind] of Object.entries({slides:'file',video:'video',overview:'people',documents:'book'})){
   $(`[data-tab="${tab}"]`).prepend(icon(kind));
 }
+$('#instagram').prepend(icon('video'));
 $('#github').prepend(icon('github'));
 $('#close-project').replaceChildren(icon('close'));
 
@@ -166,7 +167,7 @@ function renderGallery(){
     const heading=element('span','card-heading');heading.append(element('span','project-name',p.name));
     const cover=element('span','project-cover');
     if(p.poster){const img=element('img');img.src=assets+'posters/'+p.poster;img.alt='';img.loading='lazy';cover.append(img);}
-    else {const missing=element('span','cover-placeholder');missing.append(element('span','','Dokumentasi belum tersedia'));cover.append(missing);}
+    else {const missing=element('span','cover-placeholder');missing.append(element('span','',p.instagram?'Video publikasi tersedia di Instagram':'Dokumentasi belum tersedia'));cover.append(missing);}
     open.append(cover,heading,element('span','project-summary',p.subtitle),top);
     card.append(open);$('#project-grid').append(card);
   }
@@ -175,6 +176,8 @@ function renderGallery(){
 function openProject(project,trigger){
   selected=project;opener=trigger;tone();$('#project-title').textContent=project.name;$('#project-category').textContent=`Kelompok ${pad(project.id)} — ${fieldName(project)}`;
   $('#github').href=`https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-${pad(project.id)}`;
+  const instagram=$('#instagram');instagram.hidden=!project.instagram;
+  if(project.instagram){instagram.href=project.instagram;instagram.setAttribute('aria-label',`Tonton video Instagram ${project.name}, Kelompok ${pad(project.id)} (tab baru)`);}else instagram.removeAttribute('href');
   $('#project-dialog').dataset.field=project.field;
   for(const tab of ['slides','video']){const button=$(`[data-tab="${tab}"]`);button.hidden=!project[tab];button.disabled=!project[tab];}
   $('#project-dialog').showModal();showTab(project.slides?'slides':project.video?'video':'overview');
@@ -186,11 +189,12 @@ function showTab(tab){
   if(tab==='documents'){renderDocuments(p);return;}
   if(tab==='overview'){
     const overview=element('div','project-overview'),media=element('div','overview-media');
-    if(p.poster){const img=element('img');img.src=assets+'posters/'+p.poster;img.alt=`Materi asli ${p.name}`;media.append(img);}else media.append(element('p','missing-media','Video dan paparan kelompok belum tersedia.'));
+    if(p.poster){const img=element('img');img.src=assets+'posters/'+p.poster;img.alt=`Materi asli ${p.name}`;media.append(img);}else media.append(element('p','missing-media',p.instagram?'Tonton video publikasi kelompok melalui tautan Instagram.':'Video dan paparan kelompok belum tersedia.'));
     const actions=element('div','overview-actions');
     for(const [tab,label,kind] of [['video','Tonton showcase','video'],['slides','Lihat presentasi','file']]){
       if(!p[tab])continue;const button=element('button','resource-action');button.append(icon(kind),element('span','',label));button.onclick=()=>showTab(tab);actions.append(button);
     }
+    if(p.instagram)actions.append(externalLink('Tonton di Instagram',p.instagram,'video'));
     media.append(actions);overview.append(media);
     const text=element('div','overview-copy');text.append(element('h3','','Tentang proyek'),element('p','project-description',p.description));
     const docs=element('button','overview-documents');docs.append(icon('book'),element('span','','Jelajahi dokumentasi proyek'),element('span','action-arrow','→'));docs.onclick=()=>showTab('documents');text.append(docs);
